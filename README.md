@@ -1,4 +1,3 @@
-
 <div align="center">
   <img
     src="assets/github-banner.png"
@@ -6,9 +5,7 @@
     width="100%"
   />
 </div>
-
 <br/>
-
 
 # Hi, I'm Varun Nayyar 👋
 
