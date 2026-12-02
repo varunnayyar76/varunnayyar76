@@ -1,3 +1,15 @@
+
+<div align="center">
+  <img
+    src="assets/github-banner.png"
+    alt="Varun Nayyar - Technology Leader"
+    width="100%"
+  />
+</div>
+
+<br/>
+
+
 # Hi, I'm Varun Nayyar 👋
 
 ### Technology Leader | SaaS & AI Product Engineering | Solution Architecture
